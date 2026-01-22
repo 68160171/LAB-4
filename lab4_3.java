@@ -8,7 +8,7 @@ public class lab4_3 {
     public static void main(String[] args) {
 
         JFrame f = new JFrame();
-        f.setTitle("Hello program KUNRAT PARNKLIANG 68160023");
+        f.setTitle("Hello program 68160171");
         f.setSize(500, 200);
         f.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         f.setLayout(new BorderLayout());
